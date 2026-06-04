@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><button class="nav-btn active" onclick="showSection('home')">Home</button></li>
+                <li><button class="nav-btn" onclick="showSection('about')">About</button></li>
+                <li><button class="nav-btn" onclick="showSection('projects')">Projects</button></li>
+                <li><button class="nav-btn" onclick="showSection('resume')">Resume</button></li>
+                <li><button class="nav-btn" onclick="showSection('blogs')">Blogs</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+
+        <!-- HOME SECTION -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1>Welcome to My Portfolio</h1>
+                <p>I'm a committed developer specializing in crafting seamless and impactful digital experiences.</p>
+                <button class="cta-btn" onclick="showSection('about')">Learn More About Me</button>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p style="text-align:center; margin-bottom:30px;">Hello! I'm an enthusiastic and motivated developer with hands-on experience in building small projects and learning modern web technologies.</p>
+                    
+                    <table class="about-table">
+                        <tr>
+                            <th colspan="2">Professional Experience</th>
+                        </tr>
+                        <tr>
+                            <td>College Projects</td>
+                            <td>Completed small projects and assignments involving web development</td>
+                        </tr>
+                        <tr>
+                            <td>Web Development</td>
+                            <td>Built simple web pages and practiced coding exercises</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Learning</td>
+                            <td>Learning and exploring programming through personal projects</td>
+                        </tr>
+                    </table>
+
+                    <table class="about-table" style="margin-top:30px;">
+                        <tr>
+                            <th colspan="2">Core Skills</th>
+                        </tr>
+                        <tr>
+                            <td>HTML & CSS</td>
+                            <td>Building responsive web pages with clean layouts and styling</td>
+                        </tr>
+                        <tr>
+                            <td>C & C++</td>
+                            <td>Understanding programming fundamentals, data structures, and basic algorithms</td>
+                        </tr>
+                        <tr>
+                            <td>Python</td>
+                            <td>Writing simple scripts, working with basic libraries, and solving coding problems</td>
+                        </tr>
+                        <tr>
+                            <td>Java</td>
+                            <td>Learning object-oriented programming concepts and building small applications</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <h3>Portfolio Website</h3>
+                        <p>A personal portfolio website built using HTML, CSS and JavaScript with smooth section switching.</p>
+                        <div class="project-links">
+                            <button class="project-btn">View Demo</button>
+                            <button class="project-btn">Source Code</button>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>To-Do List App</h3>
+                        <p>A simple task-tracking application with add, delete and complete-task features.</p>
+                        <div class="project-links">
+                            <button class="project-btn">View Demo</button>
+                            <button class="project-btn">Source Code</button>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Weather App</h3>
+                        <p>A basic weather application that fetches real-time temperature using an API.</p>
+                        <div class="project-links">
+                            <button class="project-btn">View Demo</button>
+                            <button class="project-btn">Source Code</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME SECTION -->
+        <section id="resume" class="section">
+            <div class="container">
+                <h2>Resume</h2>
+                <div class="resume-content">
+
+                    <!-- EXPERIENCE -->
+                    <div class="resume-section">
+                        <h3>Experience</h3>
+
+                        <div class="resume-item">
+                            <h4>Web Developer Intern</h4>
+                            <p class="company">TechStart Services • 2024</p>
+                            <p>Worked on improving UI elements, fixing bugs, writing basic JavaScript functions and updating website content.</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <h4>Freelance Mini Projects</h4>
+                            <p class="company">Self-Learning • 2022 - Present</p>
+                            <p>Created small front-end projects to improve coding skills. Practiced responsive layouts, basic APIs and version control.</p>
+                        </div>
+                    </div>
+
+                    <!-- EDUCATION -->
+                    <div class="resume-section">
+                        <h3>Education</h3>
+
+                        <div class="resume-item">
+                            <h4>Bachelor's in Computer Science</h4>
+                            <p class="company">University Name • 2021 - 2024</p>
+                            <p>Focused on programming fundamentals, data structures, databases and basic full-stack concepts.</p>
+                        </div>
+                    </div>
+
+                    <!-- PROJECTS -->
+                    <div class="resume-section">
+                        <h3>Projects</h3>
+
+                        <div class="resume-item">
+                            <h4>Portfolio Website</h4>
+                            <p>Created a clean portfolio using HTML, CSS and JavaScript with interactive navigation.</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <h4>Loan Eligibility Predictor(Mini Project)</h4>
+                            <p>Developed a lightweight Loan Eligibility Predictor using JavaScript to calculate and display user eligibility based on financial inputs..</p>
+                        </div>
+
+                    </div>
+
+                    <!-- SKILLS -->
+                    <div class="resume-section">
+                        <h3>Skills</h3>
+
+                        <div class="resume-item">
+                            <p>HTML, CSS, JavaScript, React Basics, Node.js Basics, Git, Python Basics</p>
+                        </div>
+                    </div>
+
+                    <!-- CERTIFICATIONS -->
+                    <div class="resume-section">
+                        <h3>Certifications</h3>
+
+                        <div class="resume-item">
+                            <h4>Web Development Fundamentals</h4>
+                            <p class="company">Coursera • 2023</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <h4>Python for Everybody (Beginner)</h4>
+                            <p class="company">Udemy • 2022</p>
+                        </div>
+
+                    </div>
+
+                    <button class="download-btn">Download PDF Resume</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOGS SECTION (UNCHANGED) -->
+        <section id="blogs" class="section">
+            <div class="container">
+                <h2>Blog Posts</h2>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <h3>Getting Started with Modern Web Development</h3>
+                        <p class="blog-date">March 15, 2024</p>
+                        <p>Learn the fundamentals of modern web development and best practices for beginners.</p>
+                        <button class="read-more-btn">Read More</button>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Building Responsive Layouts</h3>
+                        <p class="blog-date">March 10, 2024</p>
+                        <p>Tips and techniques for creating beautiful responsive designs that work on all devices.</p>
+                        <button class="read-more-btn">Read More</button>
+                    </article>
+                    <article class="blog-card">
+                        <h3>JavaScript Best Practices</h3>
+                        <p class="blog-date">March 5, 2024</p>
+                        <p>Essential JavaScript patterns and practices every developer should know.</p>
+                        <button class="read-more-btn">Read More</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
